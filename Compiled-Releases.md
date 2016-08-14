@@ -9,7 +9,7 @@ Need help? Join the [Chat](https://github.com/NecronomiconCoding/NecroBot/wiki/C
 
 
 ### Using compiled release
-1. Download the latest release [Release.zip](https://github.com/NecronomiconCoding/NecroBot/releases).
+1. Download the latest release [Release.zip](https://github.com/NoxxDev/NecroBot/releases).
 2. Unzip the downloaded files, run the program (NecroBot.exe).
 3. A console window will appear and then soon close. This is generating the config/auth JSON files.
 4. Navigate to the Config/auth.json file.
