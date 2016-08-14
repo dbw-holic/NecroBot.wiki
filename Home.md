@@ -1,12 +1,11 @@
 # Welcome to the NecroBot wiki!
 <p align="center">
-  <a href="http://necrobot.io">
+  <a href="https://github.com/NoxxDev/NecroBot">
     <img alt="Logo" src="http://necrobot.io/img/typotype-transparent.png" width="400">
   </a>
 </p>
 
 ## Sitemap
-* [Official Website] (http://necrobot.io/)
 * [Home](https://github.com/NoxxDev/NecroBot/wiki)
 * [About NecroBot](https://github.com/NoxxDev/NecroBot/wiki/About-necrobot)
 * [FAQ](https://github.com/NoxxDev/NecroBot/wiki/FAQ)
@@ -31,7 +30,7 @@
 
 ## License This Project is licensed as GNU (GNU GENERAL PUBLIC LICENSE v3) 
 
-You can find all necessary Information [here](https://github.com/NecronomiconCoding/Pokemon-Go-Bot/blob/master/LICENSE.md).
+You can find all necessary Information [here](https://github.com/NoxxDev/NecroBot/blob/master/LICENSE.md).
 
 ## Credits
 Thanks to Feroxs' hard work on the API & Console we are able to manage something like this.
