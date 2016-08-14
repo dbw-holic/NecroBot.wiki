@@ -1,4 +1,3 @@
-* [Official Website] (http://necrobot.io/)
 * [Home](https://github.com/NoxxDev/NecroBot/wiki)
 * [About NecroBot](https://github.com/NoxxDev/NecroBot/wiki/About-necrobot)
 * [FAQ](https://github.com/NoxxDev/NecroBot/wiki/FAQ)
