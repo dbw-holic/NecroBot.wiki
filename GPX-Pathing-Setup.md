@@ -10,4 +10,4 @@
 7. Set your default coordinates near the start of your path to begin pathing.
 8. Launch the program!
 
-Submitted GPX paths can be found [here](https://github.com/NecronomiconCoding/NecroBot/wiki/Locations-&-GPX-Route-Files).
+Submitted GPX paths can be found [here](https://github.com/NoxxDev/NecroBot/wiki/Locations-&-GPX-Route-Files).
