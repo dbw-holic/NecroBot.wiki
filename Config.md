@@ -37,6 +37,12 @@ Longitude that the bot starts at. Must be between -180 and 180 values
 #### WalkingSpeedInKilometerPerHour
 Obvious walking speed in kilometers per hour
 
+#### UseWalkingSpeedVariant
+Prevents walking speed fixe
+
+#### ShowVariantWalking
+When `ShowVariantWalking` is set to `true`, NecroBot will show all variations of speed when changed.
+
 #### DisableHumanWalking
 Teleport to destinations instead of walking. NOT RECOMMENDED for the average user.
 
