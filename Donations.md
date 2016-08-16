@@ -1,6 +1,5 @@
 # Donating
-Donating can be done using PayPal or Bitcoins.
-
+Donating can be done using PayPal.
 ***
 ### PayPal donations
 Feel free to buy us all a beer, all the PayPal donations are distributed among our most active collaborators.
