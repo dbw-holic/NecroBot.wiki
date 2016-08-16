@@ -1,33 +1,33 @@
 ## FAQ overview
 
-* [Why is NecroBot requesting an email and password instead of Google OAuth token](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ/#why-is-necrobot-requesting-an-email-and-password-instead-of-google-oauth-token)
-* [Every Pokemon I try to catch returns CatchFlee and I cannot claim any Pokestops](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ#every-pokemon-i-try-to-catch-returns-catchflee-and-i-cannot-claim-any-pokestops)
-* [How do I run NecroBot without any prompts?](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ#how-do-i-run-necrobot-without-any-prompts)
-* [Can I still login to my account on the Pokemon GO app while NecroBot is running?](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ/#can-i-still-login-to-my-account-on-the-pokemon-go-app-while-necrobot-is-running)
-* [When I try to build the source code, I receive "One or more projects were not loaded correctly"](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ#when-i-try-to-build-the-source-code-i-receive-a-one-or-more-projects-were-not-loaded-correctly-error)
-* [How do I run multiple bots at once?](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ#how-do-i-run-multiple-bots-at-once)
-* [When I launch the .exe after setting my configurations, the app immediately crashes and displays a bunch of JSON reference exceptions](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ/#when-i-launch-the-exe-after-setting-my-configurations-the-app-immediately-crashes-and-displays-a-bunch-of-json-reference-exceptions)
-* [How do launch the Google login process again to change accounts?](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ#how-do-launch-the-google-login-process-again-to-change-accounts)
-* [After I paste my device code into google.com/device, Necro-Bot logs into the wrong account. How do I log into the right account?](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ/#after-i-paste-my-device-code-into-googlecomdevice-necro-bot-logs-into-the-wrong-account-how-do-i-log-into-the-right-account)
-* [How often does the bot evolve Pokemon, recycle items, or rename Pokemon?](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ/#how-often-does-the-bot-evolve-pokemon-recycle-items-or-rename-pokemon) 
-* [How does egg hatching work?](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ#how-does-egg-hatching-work)
-* [How do I use Lucky Eggs before the bot evolves Pokemon?](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ#how-do-i-use-lucky-eggs-before-the-bot-evolves-pokemon)
-* [How can I use incense, lucky eggs, and incubators?](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ#how-can-i-use-incense-lucky-eggs-and-incubators)
-* [How do I ignore to catch a Pokemon?](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ#how-do-i-ignore-to-catch-a-pokemon)
-* [Why is my bot recycling items?](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ#why-is-my-bot-recycling-items)
-* [Why are some Pokemon not being transferred?](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ/#why-are-some-pokemon-not-being-transferred)
-* [Why do I receive the "(ATTENTION) PokemonInventory is Full. Transferring pokemons..." error over and over?](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ/#why-do-i-receive-the-attention--pokemoninventory-is-full-transferring-pokemons-error-over-and-over)
-* [Why do I receive the "(ATTENTION) Encounter problem: Lure Pokemon NotAvailable" error?](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ/#why-do-i-receive-the-attention-encounter-problem-lure-pokemon-notavailable-error)
-* [I have so many candies for one Pokemon and I want to use them for experience farming. How do I do that?](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ/#i-have-so-many-candies-for-one-pokemon-and-i-want-to-use-them-for-experience-farming-how-do-i-do-that)
-* [Why are PokeStops not being loaded in the console?](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ/#why-are-pokestops-not-being-loaded-in-the-console)
-* [My Bot is repeating DisplayHighestCP](https://github.com/NecronomiconCoding/NecroBot/wiki/_new#my-bot-is-repeating-displayhighestcp)
-* [Why is this Bot a bit slower than others?](https://github.com/NecronomiconCoding/NecroBot/wiki/FaQ#why-is-this-bot-a-bit-slower-than-others)
-* [What does IV mean?](https://github.com/NecronomiconCoding/NecroBot/wiki/FaQ#what-does-iv-mean)
-* [Where can I find the change location?](https://github.com/NecronomiconCoding/NecroBot/wiki/FaQ#where-can-i-find-the-change-location)
-* [How do I know which radius value to use?](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ#how-do-i-know-which-radius-value-to-use)
-* [How do I configure the bot to not catch any Pokemon?](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ/#how-do-i-configure-the-bot-to-not-catch-any-pokemon)
-* [I received a "An existing connection was forcibly closed by the remote host." exception during runtime](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ/#i-received-a-an-existing-connection-was-forcibly-closed-by-the-remote-host-exception-during-runtime)
-* [What translations does NecroBot support?](https://github.com/NecronomiconCoding/NecroBot/wiki/FAQ/#what-translations-does-necrobot-support)
+* [Why is NecroBot requesting an email and password instead of Google OAuth token](https://github.com/NoxxDev/NecroBot/wiki/FAQ/#why-is-necrobot-requesting-an-email-and-password-instead-of-google-oauth-token)
+* [Every Pokemon I try to catch returns CatchFlee and I cannot claim any Pokestops](https://github.com/NoxxDev/NecroBot/wiki/FAQ#every-pokemon-i-try-to-catch-returns-catchflee-and-i-cannot-claim-any-pokestops)
+* [How do I run NecroBot without any prompts?](https://github.com/NoxxDev/NecroBot/wiki/FAQ#how-do-i-run-necrobot-without-any-prompts)
+* [Can I still login to my account on the Pokemon GO app while NecroBot is running?](https://github.com/NoxxDev/NecroBot/wiki/FAQ/#can-i-still-login-to-my-account-on-the-pokemon-go-app-while-necrobot-is-running)
+* [When I try to build the source code, I receive "One or more projects were not loaded correctly"](https://github.com/NoxxDev/NecroBot/wiki/FAQ#when-i-try-to-build-the-source-code-i-receive-a-one-or-more-projects-were-not-loaded-correctly-error)
+* [How do I run multiple bots at once?](https://github.com/NoxxDev/NecroBot/wiki/FAQ#how-do-i-run-multiple-bots-at-once)
+* [When I launch the .exe after setting my configurations, the app immediately crashes and displays a bunch of JSON reference exceptions](https://github.com/NoxxDev/NecroBot/wiki/FAQ/#when-i-launch-the-exe-after-setting-my-configurations-the-app-immediately-crashes-and-displays-a-bunch-of-json-reference-exceptions)
+* [How do launch the Google login process again to change accounts?](https://github.com/NoxxDev/NecroBot/wiki/FAQ#how-do-launch-the-google-login-process-again-to-change-accounts)
+* [After I paste my device code into google.com/device, Necro-Bot logs into the wrong account. How do I log into the right account?](https://github.com/NoxxDev/NecroBot/wiki/FAQ/#after-i-paste-my-device-code-into-googlecomdevice-necro-bot-logs-into-the-wrong-account-how-do-i-log-into-the-right-account)
+* [How often does the bot evolve Pokemon, recycle items, or rename Pokemon?](https://github.com/NoxxDev/NecroBot/wiki/FAQ/#how-often-does-the-bot-evolve-pokemon-recycle-items-or-rename-pokemon) 
+* [How does egg hatching work?](https://github.com/NoxxDev/NecroBot/wiki/FAQ#how-does-egg-hatching-work)
+* [How do I use Lucky Eggs before the bot evolves Pokemon?](https://github.com/NoxxDev/NecroBot/wiki/FAQ#how-do-i-use-lucky-eggs-before-the-bot-evolves-pokemon)
+* [How can I use incense, lucky eggs, and incubators?](https://github.com/NoxxDev/NecroBot/wiki/FAQ#how-can-i-use-incense-lucky-eggs-and-incubators)
+* [How do I ignore to catch a Pokemon?](https://github.com/NoxxDev/NecroBot/wiki/FAQ#how-do-i-ignore-to-catch-a-pokemon)
+* [Why is my bot recycling items?](https://github.com/NoxxDev/NecroBot/wiki/FAQ#why-is-my-bot-recycling-items)
+* [Why are some Pokemon not being transferred?](https://github.com/NoxxDev/NecroBot/wiki/FAQ/#why-are-some-pokemon-not-being-transferred)
+* [Why do I receive the "(ATTENTION) PokemonInventory is Full. Transferring pokemons..." error over and over?](https://github.com/NoxxDev/NecroBot/wiki/FAQ/#why-do-i-receive-the-attention--pokemoninventory-is-full-transferring-pokemons-error-over-and-over)
+* [Why do I receive the "(ATTENTION) Encounter problem: Lure Pokemon NotAvailable" error?](https://github.com/NoxxDev/NecroBot/wiki/FAQ/#why-do-i-receive-the-attention-encounter-problem-lure-pokemon-notavailable-error)
+* [I have so many candies for one Pokemon and I want to use them for experience farming. How do I do that?](https://github.com/NoxxDev/NecroBot/wiki/FAQ/#i-have-so-many-candies-for-one-pokemon-and-i-want-to-use-them-for-experience-farming-how-do-i-do-that)
+* [Why are PokeStops not being loaded in the console?](https://github.com/NoxxDev/NecroBot/wiki/FAQ/#why-are-pokestops-not-being-loaded-in-the-console)
+* [My Bot is repeating DisplayHighestCP](https://github.com/NoxxDev/NecroBot/wiki/_new#my-bot-is-repeating-displayhighestcp)
+* [Why is this Bot a bit slower than others?](https://github.com/NoxxDev/NecroBot/wiki/FaQ#why-is-this-bot-a-bit-slower-than-others)
+* [What does IV mean?](https://github.com/NoxxDev/NecroBot/wiki/FaQ#what-does-iv-mean)
+* [Where can I find the change location?](https://github.com/NoxxDev/NecroBot/wiki/FaQ#where-can-i-find-the-change-location)
+* [How do I know which radius value to use?](https://github.com/NoxxDev/NecroBot/wiki/FAQ#how-do-i-know-which-radius-value-to-use)
+* [How do I configure the bot to not catch any Pokemon?](https://github.com/NoxxDev/NecroBot/wiki/FAQ/#how-do-i-configure-the-bot-to-not-catch-any-pokemon)
+* [I received a "An existing connection was forcibly closed by the remote host." exception during runtime](https://github.com/NoxxDev/NecroBot/wiki/FAQ/#i-received-a-an-existing-connection-was-forcibly-closed-by-the-remote-host-exception-during-runtime)
+* [What translations does NecroBot support?](https://github.com/NoxxDev/NecroBot/wiki/FAQ/#what-translations-does-necrobot-support)
 
 ### Why is NecroBot requesting an email and password instead of Google OAuth token?
 Niantic changed the way that PokemonGO authenticates with the Google service which stopped supporting the OAuth service that FeroxRev's PokemonGO API was using. If you have security concerns over using your Google account for this, then create a PTC account or look through the source code yourself and compile the program yourself.
@@ -145,7 +145,7 @@ We are using a Humanizer, doesnt spam the Servers & hopefully will help in a ban
 
 ***
 ### Where can I find the change location?
-Right [here](https://github.com/NecronomiconCoding/NecroBot/wiki/Getting-Started#changing-the-location-of-the-bot).
+Right [here](https://github.com/NoxxDev/NecroBot/wiki/Getting-Started#changing-the-location-of-the-bot).
 
 ***
 ### How do I know which radius value to use?
