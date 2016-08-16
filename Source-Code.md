@@ -1,6 +1,6 @@
 # Getting Started - Source Code Setup
 Note: You will need some basic Computer Experience.
-Need help? Join the [Chat](https://github.com/NecronomiconCoding/NecroBot/wiki/Chat-&-Rules#chatting-using-discord)! The Issue Tracker is not for help!
+Need help? Join the [Chat](https://github.com/NoxxDev/NecroBot/wiki/Chat-&-Rules#chatting-using-discord)! The Issue Tracker is not for help!
 
 ## These instructions are only for individuals who wish to modify the source code. If you want to just run the bot, please go [here](https://github.com/NoxxDev/NecroBot/wiki/Compiled-Releases).
 
@@ -9,8 +9,8 @@ Need help? Join the [Chat](https://github.com/NecronomiconCoding/NecroBot/wiki/C
 Download and Install [Visual Studio 2015](https://go.microsoft.com/fwlink/?LinkId=691978&clcid=0x409).
 
 #### Source code as zip-files
-1. Get the current source code from [Code](https://github.com/NecronomiconCoding/NecroBot/archive/master.zip).
-2. Get the current version of the RocketAPI we use from [RocketAPI](https://github.com/NecronomiconCoding/NecroBot-Rocket-API/archive/master.zip)
+1. Get the current source code from [Code](https://github.com/NoxxDev/NecroBot/archive/master.zip).
+2. Get the current version of the RocketAPI we use from [RocketAPI](https://github.com/NoxxDev/NecroBot-Rocket-API/archive/master.zip)
 3. Unzip the source code for NecroBot
 4. Unzip the RocketAPI so the folder structure matches `NecroBot\FeroxRev\PokemonGo.RocketAPI\`
 	
@@ -53,9 +53,9 @@ Download and Install [Visual Studio 2015](https://go.microsoft.com/fwlink/?LinkI
 7. Save the auth.json file
 8. Edit bin/debug/Config/config.json with your desired settings
  * The defaults settings are generic so you WILL have to modify these to match what you expect from NecroBot.
- * More details on these settings can be found [here](https://github.com/NecronomiconCoding/NecroBot/wiki/Config)
- * For GPX Path Setup, follow the guide at [GPX Pathing Setup](https://github.com/NecronomiconCoding/NecroBot/wiki/Getting-Started#gpx-pathing-setup)
- * For Sniping Setup, follow the guide at [Sniping Setup](https://github.com/NecronomiconCoding/NecroBot/wiki/Sniping-Setup)
+ * More details on these settings can be found [here](https://github.com/NoxxDev/NecroBot/wiki/Config)
+ * For GPX Path Setup, follow the guide at [GPX Pathing Setup](https://github.com/NoxxDev/NecroBot/wiki/Getting-Started#gpx-pathing-setup)
+ * For Sniping Setup, follow the guide at [Sniping Setup](https://github.com/NoxxDev/NecroBot/wiki/Sniping-Setup)
 9. Put your latitude and longitude values in the `DefaultLatitude` and `DefaultLongitude` variables 
  * You can find GPS coordinates [here](http://mondeca.com/index.php/en/any-place-en) to fit your desired location.
 10. Save the config.json file
