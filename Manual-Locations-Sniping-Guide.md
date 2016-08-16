@@ -15,7 +15,7 @@ Each configuration will not be applied until NecroBot is restarted.
 
 1. Enable sniping by setting `SnipeAtPokestops` to `true`
 2. Navigate to the config.json located in the Config folder and locate the  `PokemonToSnipe` list
-3. Locate the `Locations` section in the `PokemonToSnipe` list. This is where we begin setting up our sniping points. Check the [Resources](https://github.com/NecronomiconCoding/NecroBot/wiki/Resources) section for locations. You can list multiple locations for the NecroBot to check.
+3. Locate the `Locations` section in the `PokemonToSnipe` list. This is where we begin setting up our sniping points. Check the [Resources](https://github.com/NoxxDev/NecroBot/wiki/Resources) section for locations. You can list multiple locations for the NecroBot to check.
 An example of this would be:
 
    ```JSON
