@@ -2,7 +2,7 @@
 Note: You will need some basic Computer Experience.
 Need help? Join the [Chat](https://github.com/NecronomiconCoding/NecroBot/wiki/Chat-&-Rules#chatting-using-discord)! The Issue Tracker is not for help!
 
-## These instructions are only for individuals who wish to modify the source code. If you want to just run the bot, please go [here](https://github.com/NecronomiconCoding/NecroBot/wiki/Compiled-Releases).
+## These instructions are only for individuals who wish to modify the source code. If you want to just run the bot, please go [here](https://github.com/NoxxDev/NecroBot/wiki/Compiled-Releases).
 
 ### Using GitHub pull and repository
 #### **Downloading necessary files**
