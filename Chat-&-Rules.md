@@ -13,7 +13,7 @@ Talking/chatting about other bots can be done on [Reddit](https://www.reddit.com
 ***
 ### Rules
 1. Do not argue with ranks, this means anyone who has a rank higher than Donator.
-2. Do not post pre-compiled programs/links except for [NecroBot's official Github releases](https://github.com/NecronomiconCoding/NecroBot/releases).
+2. Do not post pre-compiled programs/links except for [NecroBot's official Github releases This Fork](https://github.com/NoxxDev/NecroBot/releases).
 3. Posting binaries is forbidden (who knows what might be in there).
 4. Selling in our Discord server is not allowed.
 5. Keep it mature, don't insult people, be respectful, and have fun.
